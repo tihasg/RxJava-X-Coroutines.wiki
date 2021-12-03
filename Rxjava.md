@@ -1,3 +1,3 @@
- O que é Rxjava?​
+### **O que é Rxjava?​**
 
 * **RxJava é uma API genérica e bem documentada que permite a representação funcional e declarativa de qualquer operação como um fluxo assíncrono de dados, que pode ser criado em qualquer thread e consumido por vários objetos de diferentes threads. Com RxJava obtém-se acesso a um framework capaz de gerenciar e manipular itens de forma reativa, permitindo complexas manipulações de eventos e gerenciamento de esquemas em uma interface muito amigável ao programador. O RxJava já está bastante estabelecido, o que leva muitas organizações a procurarem especificamente por desenvolvedores que se sintam confortáveis ​​com o uso desta biblioteca.**
