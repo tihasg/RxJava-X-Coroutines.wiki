@@ -1,6 +1,12 @@
 Coroutines vs Rxjava
 
 ----
+Rx java vs Coroutines,
 
+Vou mostrar requisão assícronica com.
+
+O Coroutines é uma feature do Kotlin que possibilita escrever códigos assíncronos mais facilmente e de maneira sequencial
+
+O RxJava é uma biblioteca que possibilita o uso da programação reativa, e tb escrever códigos assíncronos mais facilmente e de maneira sequencial
 
 
